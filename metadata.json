@@ -1,0 +1,8 @@
+{
+  "name": "Klonlama Laboratuvarı Web Uygulaması",
+  "description": "Somatik hücre nükleer transferi (SCNT) biyolojisini oyunlaştıran interaktif klonlama laboratuvarı simülasyonu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

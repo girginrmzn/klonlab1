@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Klonlama Laboratuvarı Web Uygulaması</string>
+    <string name="hero_badge">SCNT BİYOLOJİ SİMÜLATÖRÜ</string>
+    <string name="hero_title">KlonLab: Yaşamın Kodu</string>
+    <string name="hero_subtitle">İki aşamalı klonlama yolculuğu: Önce 5 bilgi sorusunu çöz, ardından laboratuvarı yönet.</string>
+    <string name="start_gate_cta">1. Aşamaya Başla (Bilgi Kapısı)</string>
+    <string name="knowledge_label">Bilgi Puanı</string>
+    <string name="choice_label">Seçim Kalitesi</string>
+    <string name="luck_label">Şans Etkisi</string>
+    <string name="remediation_title">Mikro Öğrenme Kartı</string>
+    <string name="remediation_retry">Kavradım, Yeniden Yanıtla</string>
+    <string name="next_stage_cta">Sonraki Aşamaya Geç</string>
+    <string name="confirm_decision_cta">Protokolü Uygula</string>
+    <string name="replay_cta">Yeni Simülasyon Başlat</string>
+    <string name="improve_strategy_cta">Aşamalara Göz At</string>
+    <string name="widget_description">KlonLab puanı, günlük seri, rozetler ve araştırmacı seviyesi özeti (4x3).</string>
+    <string name="widget_tap_hint">Laboratuvarı Açmak İçin Dokun • 4x3 KlonLab</string>
+</resources>
